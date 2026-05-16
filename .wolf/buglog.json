@@ -1,4 +1,65 @@
 {
   "version": 1,
-  "bugs": []
+  "bugs": [
+    {
+      "id": "bug-001",
+      "timestamp": "2026-05-16T14:21:00-06:00",
+      "error_message": "Start-Process: This command cannot be run due to the error: %1 is not a valid Win32 application.",
+      "file": ".codex/logs/kid-dev.out.log",
+      "root_cause": "PowerShell Start-Process was given the pnpm shim instead of the Windows pnpm.cmd executable.",
+      "fix": "Resolved pnpm with Get-Command pnpm.cmd and used that path for background dev-server launches.",
+      "tags": ["windows", "pnpm", "dev-server"],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-16T14:21:00-06:00"
+    },
+    {
+      "id": "bug-002",
+      "timestamp": "2026-05-16T14:22:00-06:00",
+      "error_message": "turbo dev --filter=kid: No package found with name 'kid' in workspace",
+      "file": "apps/kid/package.json",
+      "root_cause": "The app package was named @rewired/kid while the required done-condition command filters by kid.",
+      "fix": "Renamed the app package to kid and regenerated the lockfile so pnpm dev --filter=kid resolves.",
+      "tags": ["turbo", "workspace", "package-name"],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-16T14:22:00-06:00"
+    },
+    {
+      "id": "bug-003",
+      "timestamp": "2026-05-16T14:07:00-06:00",
+      "error_message": "expo install --check: react-native-safe-area-context and react-native-screens should be updated for best compatibility",
+      "file": "apps/kid/package.json",
+      "root_cause": "Initial pnpm install selected newer native package versions than Expo SDK 55 expected.",
+      "fix": "Pinned react-native-safe-area-context to ~5.6.2 and react-native-screens to ~4.23.0.",
+      "tags": ["expo", "sdk-55", "dependencies"],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-16T14:07:00-06:00"
+    },
+    {
+      "id": "bug-004",
+      "timestamp": "2026-05-16T14:09:00-06:00",
+      "error_message": "TypeScript could not find react/jsx-runtime declarations or expo-status-bar module",
+      "file": "apps/kid/package.json",
+      "root_cause": "The Expo app shell was missing @types/react and expo-status-bar dependencies needed by the new TSX routes.",
+      "fix": "Added expo-status-bar and @types/react to the kid app.",
+      "tags": ["typescript", "expo", "dependencies"],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-16T14:09:00-06:00"
+    },
+    {
+      "id": "bug-005",
+      "timestamp": "2026-05-16T14:25:00-06:00",
+      "error_message": "Android visual boot blocked: adb devices listed no devices and emulator.exe -list-avds returned no AVDs",
+      "file": ".planning/STATE.md",
+      "root_cause": "The local Android environment has SDK tooling but no connected device or configured emulator image.",
+      "fix": "Recorded Android human/device verification as the next gate; app-level Expo, TypeScript, lint, and Metro checks pass.",
+      "tags": ["android", "verification", "environment"],
+      "related_bugs": [],
+      "occurrences": 1,
+      "last_seen": "2026-05-16T14:25:00-06:00"
+    }
+  ]
 }

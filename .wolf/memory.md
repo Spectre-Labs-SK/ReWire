@@ -7,3 +7,4 @@
 
 | Time | Action | File(s) | Outcome | ~Tokens |
 |------|--------|---------|---------|--------|
+| 08:27 | Bootstrapped kid Expo SDK 55 shell with Expo Router and terminal-green home stub | apps/kid | typecheck/lint pass; Metro starts with `pnpm dev --filter=kid`; Android visual check blocked by no device/AVD | ~4000 |

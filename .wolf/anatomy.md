@@ -513,13 +513,40 @@
 
 ## apps/kid/
 
-- `package.json` — Node.js package manifest (~145 tok)
+- `app.json` — Expo app config for ReWired kid shell (~80 tok)
+- `babel.config.js` — Expo Router Babel config (~32 tok)
+- `expo-env.d.ts` — Expo and Expo Router type references (~12 tok)
+- `metro.config.js` — Expo Metro config with pnpm monorepo watchFolders and nodeModulesPaths (~94 tok)
+- `package.json` — Expo SDK 55 kid app package manifest (~210 tok)
 - `README.md` — Project documentation (~59 tok)
-- `tsconfig.json` — TypeScript configuration (~40 tok)
+- `tsconfig.json` — TypeScript config for Expo Router app/constants/components (~54 tok)
 
-## apps/kid/src/
+## apps/kid/app/
 
-- `app.ts` — Exports kidApp (~113 tok)
+- `_layout.tsx` — Root Expo Router layout with dark background and status bar (~91 tok)
+- `index.tsx` — Redirects root route to `/home` (~20 tok)
+
+## apps/kid/app/(app)/
+
+- `_layout.tsx` — App route group stack layout with dark background (~56 tok)
+- `home.tsx` — Proof-of-life REWIRED terminal green home screen (~152 tok)
+
+## apps/kid/app/(auth)/
+
+- `onboarding.tsx` — Placeholder onboarding route stub (~104 tok)
+
+## apps/kid/assets/
+
+- `.gitkeep` — Keeps empty asset directory tracked (~0 tok)
+
+## apps/kid/components/
+
+- `.gitkeep` — Keeps empty component directory tracked (~0 tok)
+
+## apps/kid/constants/
+
+- `colors.ts` — Terminal palette constants, including #00FF41 and #0A0A0A (~49 tok)
+- `fonts.ts` — Monospace font token (~13 tok)
 
 ## apps/signal/
 

@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "ReWired",
+    "slug": "rewired-kid",
+    "scheme": "rewired",
+    "version": "0.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": ["expo-router"],
+    "android": {
+      "package": "com.spectrelabs.rewired.kid"
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

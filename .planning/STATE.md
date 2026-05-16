@@ -1,8 +1,8 @@
 # ReWired State
 
 Updated: 2026-05-16  
-Branch: `nightbuild-rewired-monorepo-phase-0`  
-Mode: Night Build, GSD new project auto initialization
+Branch: `phase0-kid-expo-boot`  
+Mode: Phase 0 Session 2 - Kid Expo Router boot
 
 ## Current Truth
 
@@ -25,11 +25,20 @@ Mode: Night Build, GSD new project auto initialization
 - Added Signal app package shell.
 - Created GSD project artifacts for `/gsd-new-project --auto`.
 - Captured Night Build protocol in `.planning/NIGHT_BUILD_PROTOCOL.md`.
+- Created branch `phase0-kid-expo-boot` for the kid Expo boot session.
+- Converted `apps/kid` from a package shell into an Expo SDK 55 app shell.
+- Added Expo Router file-based routes under `apps/kid/app`.
+- Added terminal-green proof-of-life home screen and onboarding stub.
+- Added `apps/kid` Expo config, Babel config, and pnpm-aware Metro config.
+- Verified `pnpm --filter kid exec expo install --check`, `pnpm typecheck`, and `pnpm lint`.
+- Verified `pnpm dev --filter=kid` starts the Expo dev server for `kid`.
+- Updated the Notion build log for Session 2.
 
 ## Next Gate
 
-Install and verify workspace tooling, then start Phase 0 execution from
-roadmap item `0.1 Monorepo Foundation`.
+Android human/device verification for `apps/kid`: connect a device or create an
+AVD, run `pnpm --filter kid android`, and confirm the black `REWIRED` screen in
+terminal green.
 
 ## Do Not Forget
 
@@ -38,3 +47,5 @@ roadmap item `0.1 Monorepo Foundation`.
 - Use one ReWired Supabase project for both ReWired apps.
 - Add Supabase setup to GSD todos until the project is linked.
 - Do not start Play Store work before COPPA consent UI exists.
+- Android visual boot was not confirmed in-session because `adb devices` showed
+  no connected devices and the SDK returned no configured AVDs.
