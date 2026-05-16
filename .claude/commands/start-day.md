@@ -33,10 +33,14 @@ Follow CLAUDE.md § START DAY PROTOCOL end-to-end.
    for any recent fixes touching files in the user's stated task.
 3. Step 3 — Confirm focus: output the Boot Report block exactly as
    specified in CLAUDE.md.
-4. Step 4 — Hand off: do NOT auto-invoke any GSD command. Suggest
+4. Step 4 — Helper-agent routing: if the user's stated task is new app/repo
+   bootstrap, Notion-to-repo setup, agent-ready setup, or copied residue
+   cleanup, surface `.codex/agents/app-bootstrap-orchestrator.toml` as the
+   recommended helper.
+5. Step 5 — Hand off: do NOT auto-invoke any GSD command. Suggest
    the appropriate slash command (e.g. /gsd:resume-work,
    /gsd:next, /gsd:health) only if the user's stated task warrants it.
-5. Step 5 — Log the boot: append one line to .wolf/memory.md in the
+6. Step 6 — Log the boot: append one line to .wolf/memory.md in the
    format `| HH:MM | Boot Report | — | <branch>/<flags count> | ~50 tok |`.
 
 If the weekly skill review threshold (>=7 days since last review) is
