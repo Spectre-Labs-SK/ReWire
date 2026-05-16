@@ -1,0 +1,22 @@
+{
+  "name": "rewired",
+  "private": true,
+  "version": "0.0.0",
+  "description": "ReWired monorepo for the kid app, Signal adult app, shared UI, database, and configuration packages.",
+  "packageManager": "pnpm@11.1.2",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "check": "pnpm lint && pnpm typecheck",
+    "clean": "turbo clean"
+  },
+  "devDependencies": {
+    "eslint": "^9.27.0",
+    "prettier": "^3.5.3",
+    "turbo": "^2.5.3",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.48.0"
+  }
+}

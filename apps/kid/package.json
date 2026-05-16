@@ -1,0 +1,22 @@
+{
+  "name": "@rewired/kid",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "expo start",
+    "android": "expo run:android",
+    "web": "expo start --web",
+    "build": "tsc --noEmit",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "clean": "node -e \"console.log('kid clean: no output')\""
+  },
+  "dependencies": {
+    "@rewired/db": "workspace:*",
+    "@rewired/ui": "workspace:*"
+  },
+  "devDependencies": {
+    "@rewired/config": "workspace:*"
+  }
+}
