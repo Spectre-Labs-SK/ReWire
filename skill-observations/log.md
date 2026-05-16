@@ -12,7 +12,7 @@ No observations logged yet for ReWire.
 
 ### Observation 1: Bootstrap Agent Pattern
 
-**Status:** OPEN
+**Status:** ACTIONED
 **Date:** 2026-05-16
 **Session context:** ReWire startup infrastructure setup.
 **Skill:** New skill candidate: app-bootstrap-orchestrator
@@ -31,3 +31,6 @@ verification and Notion/GSD logging.
 **Principle:** When a project-start sequence crosses docs, local tools, skills,
 and Notion, it should become a first-class setup agent so future builds start
 clean instead of inheriting stale project residue.
+
+**Actioned:** Created `.codex/agents/app-bootstrap-orchestrator.toml` as a
+project-local Codex subagent template for app/bootstrap setup.

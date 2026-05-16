@@ -11,6 +11,7 @@
 ## Key Learnings
 
 <!-- Project-specific conventions discovered during development. -->
+- Project-local Codex helper agents live in `.codex/agents/*.toml` and use a `description` plus `developer_instructions` format.
 - ReWire `apps/kid` package is named `kid` so the required root command `pnpm dev --filter=kid` resolves in Turbo.
 - Expo SDK 55 reports `expo-router` bundled as `~55.0.14`; use SDK-aligned router package versions rather than the old npm major `3.x` label.
 - `apps/kid/metro.config.js` must remain CommonJS for Expo/Metro and sets `watchFolders` to the monorepo root, root/project `nodeModulesPaths`, and `disableHierarchicalLookup: true` for pnpm.
@@ -25,4 +26,5 @@
 ## Decision Log
 
 <!-- Significant technical decisions with rationale. Why X was chosen over Y. -->
+- 2026-05-16: Accepted the `app-bootstrap-orchestrator` helper-agent idea and implemented it as `.codex/agents/app-bootstrap-orchestrator.toml`.
 - 2026-05-16: For Phase 0 Session 2, `apps/kid` uses Expo SDK 55 with `expo-dev-client` and Expo Router file routes only; Supabase, analytics, real screens, and Signal remain out of scope.

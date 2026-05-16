@@ -11,7 +11,6 @@
 - Configure Expo SDK 55 app shells for `apps/kid` and `apps/signal`.
 - Add GitHub Actions for monorepo lint and TypeScript checks.
 - Convert `packages/ui` token/component inventory into real RN/Web components.
-- Build the app-bootstrap-orchestrator agent and log it to Notion.
 
 ## Blocked Until Supabase Exists
 
@@ -24,3 +23,9 @@
 
 - Android Home todo: not needed. `ANDROID_HOME` and `ANDROID_SDK_ROOT` were
   already set before this run.
+
+## Completed
+
+- Built the `app-bootstrap-orchestrator` Codex subagent at
+  `.codex/agents/app-bootstrap-orchestrator.toml` and marked the related skill
+  observation as actioned.

@@ -8,3 +8,4 @@
 | Time | Action | File(s) | Outcome | ~Tokens |
 |------|--------|---------|---------|--------|
 | 08:27 | Bootstrapped kid Expo SDK 55 shell with Expo Router and terminal-green home stub | apps/kid | typecheck/lint pass; Metro starts with `pnpm dev --filter=kid`; Android visual check blocked by no device/AVD | ~4000 |
+| 08:47 | Created app-bootstrap-orchestrator Codex subagent and actioned the observation | .codex/agents/app-bootstrap-orchestrator.toml, skill-observations/log.md, .planning/TODO.md | helper-agent idea is now implemented locally | ~1200 |
