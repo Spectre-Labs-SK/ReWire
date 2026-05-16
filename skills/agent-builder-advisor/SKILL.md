@@ -70,6 +70,10 @@ with OpenWolf, GSD, Impeccable, task-observer, skills, and root agent docs.
 Trigger: "set up a new app", "bootstrap this Notion page", "new build from
 Notion", or "make the repo ready for agents".
 
+Installed specs:
+- Claude Code: `.claude/agents/app-bootstrap-orchestrator.md`
+- Codex: `.codex/agents/app-bootstrap-orchestrator.toml`
+
 Starter Claude subagent template:
 
 ```markdown

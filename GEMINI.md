@@ -19,13 +19,15 @@ stack, safety constraints, and workflow expectations.
 3. Check `.planning/TODO.md` and GSD state before choosing implementation work.
 4. Suggest helper agents using `skills/agent-builder-advisor` when workflow gaps appear.
 5. For new app/repo bootstrap, Notion-to-repo setup, agent-ready setup, or copied
-   residue cleanup, use `.codex/agents/app-bootstrap-orchestrator.toml` as the
-   canonical helper-agent spec.
+   residue cleanup, use `.claude/agents/app-bootstrap-orchestrator.md` and
+   `.codex/agents/app-bootstrap-orchestrator.toml` as the canonical helper-agent
+   specs.
 
 ## End Session
 
 End with changed files, verification, unresolved GSD todos, OpenWolf notes, and
 recommended helper agents. If a reusable setup or automation idea appears,
 mirror it to `.planning/TODO.md` and Notion. If it overlaps repo/app bootstrap,
-update `.codex/agents/app-bootstrap-orchestrator.toml` rather than inventing a
-parallel helper.
+update `.claude/agents/app-bootstrap-orchestrator.md` and
+`.codex/agents/app-bootstrap-orchestrator.toml` rather than inventing a parallel
+helper.

@@ -35,8 +35,9 @@ Follow CLAUDE.md § START DAY PROTOCOL end-to-end.
    specified in CLAUDE.md.
 4. Step 4 — Helper-agent routing: if the user's stated task is new app/repo
    bootstrap, Notion-to-repo setup, agent-ready setup, or copied residue
-   cleanup, surface `.codex/agents/app-bootstrap-orchestrator.toml` as the
-   recommended helper.
+   cleanup, surface `.claude/agents/app-bootstrap-orchestrator.md` as the
+   recommended Claude helper and `.codex/agents/app-bootstrap-orchestrator.toml`
+   as the Codex mirror.
 5. Step 5 — Hand off: do NOT auto-invoke any GSD command. Suggest
    the appropriate slash command (e.g. /gsd:resume-work,
    /gsd:next, /gsd:health) only if the user's stated task warrants it.

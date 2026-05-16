@@ -132,14 +132,16 @@ and `skill-observations/log.md`. Use `skills/agent-builder-advisor` at session
 start when the next useful helper agent is unclear. If the session is about
 bootstrapping a new app/repo from a Notion page, making a repo agent-ready, or
 cleaning copied setup residue, route that work through
-`.codex/agents/app-bootstrap-orchestrator.toml`.
+`.claude/agents/app-bootstrap-orchestrator.md` for Claude Code and
+`.codex/agents/app-bootstrap-orchestrator.toml` for Codex.
 
 End every substantive session by summarizing changes, verification, unresolved
 GSD todos, OpenWolf/session observations, and any recommended helper agents.
 If a reusable project-setup or workflow automation idea appears, mirror it into
 `.planning/TODO.md` and Notion. If the idea is a repo/app bootstrap workflow,
 check whether `.codex/agents/app-bootstrap-orchestrator.toml` should be updated
-instead of creating a duplicate helper.
+and mirror changes to `.claude/agents/app-bootstrap-orchestrator.md` instead of
+creating a duplicate helper.
 
 ## Notion Workstation
 https://www.notion.so/35d4144fa9cc81d58c7fc57a024b6ab9
