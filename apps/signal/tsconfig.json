@@ -1,7 +1,14 @@
 {
   "extends": "../../packages/config/tsconfig/base.json",
   "compilerOptions": {
-    "rootDir": "src"
+    "jsx": "react-jsx"
   },
-  "include": ["src/**/*.ts"]
+  "include": [
+    "app/**/*.ts",
+    "app/**/*.tsx",
+    "constants/**/*.ts",
+    "expo-env.d.ts",
+    "src/**/*.ts",
+    ".expo/types/**/*.ts"
+  ]
 }

@@ -11,7 +11,14 @@
     "typecheck": "tsc --noEmit",
     "clean": "node -e \"console.log('ui clean: no output')\""
   },
+  "peerDependencies": {
+    "react": "19.2.0",
+    "react-native": "0.83.6"
+  },
   "devDependencies": {
-    "@rewired/config": "workspace:*"
+    "@rewired/config": "workspace:*",
+    "@types/react": "^19.2.14",
+    "react": "19.2.0",
+    "react-native": "0.83.6"
   }
 }

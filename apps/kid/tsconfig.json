@@ -9,6 +9,7 @@
     "components/**/*.ts",
     "components/**/*.tsx",
     "constants/**/*.ts",
+    "services/**/*.ts",
     "expo-env.d.ts",
     ".expo/types/**/*.ts"
   ]
